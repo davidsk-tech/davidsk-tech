@@ -1,42 +1,39 @@
 # Hi, I'm David Kambinda 👋
 
-💻 IT Student | Aspiring Web Developer
+**Early-career software developer | Python · JavaScript · SQL | Technical support**
 
-I enjoy building practical web applications and improving my skills in frontend development and JavaScript.
+I'm based in Windhoek, Namibia. I have completed the final year of my IT diploma and passed all modules; graduation is expected in 2027. I enjoy building practical applications, understanding how systems work, and troubleshooting problems from the user's point of view.
 
----
+[View my portfolio](https://davidsk-tech.github.io/codveda-web-internship/) · [LinkedIn](https://na.linkedin.com/in/david-kambinda-83a56b388)
 
-## 🚀 Projects
+## Featured projects
 
-### 🌐 Portfolio Website
-A responsive multi-page portfolio built using HTML, CSS, and JavaScript.
+| Project | What it demonstrates | Explore |
+| --- | --- | --- |
+| **Codveda Web Development Internship** | Responsive multi-page portfolio, DOM interaction, JavaScript validation, and a task manager with persistent browser storage | [Source](https://github.com/davidsk-tech/codveda-web-internship) · [Live portfolio](https://davidsk-tech.github.io/codveda-web-internship/) · [To-Do app](https://davidsk-tech.github.io/codveda-web-internship/todo/) |
+| **NovaWatch** | Responsive product landing page, CSS layouts and animations, mobile navigation and a consistent visual design | [Source and setup](https://github.com/davidsk-tech/novawatch-landing-page) |
+| **DecodeLabs Python Projects** | Command-line application development: task management, expense tracking, a quiz game and a password generator exercise | [Source and usage](https://github.com/davidsk-tech/decodelabs_tasks) |
 
-Live Site  
-https://davidsk-tech.github.io/codveda-web-internship/
+## Technical toolkit
 
-Repository  
-https://github.com/davidsk-tech/codveda-web-internship
+| Area | Technologies and skills |
+| --- | --- |
+| Programming | Python, JavaScript, MQL5 |
+| Web | HTML5, CSS3, responsive design, DOM, localStorage |
+| Databases | SQL, relational database fundamentals |
+| Engineering | Git, debugging, testing fundamentals, technical documentation |
+| IT support | Hardware and software troubleshooting, installations, system setup, user support |
 
----
+## What I am building toward
 
-### ✅ To-Do List App
-A dynamic task manager built with JavaScript and localStorage.
+- Backend development, APIs and database-driven applications.
+- Reliable, modular software and practical testing.
+- Continued full-stack development through hands-on projects.
 
-Features:
-- Add tasks
-- Delete tasks
-- Mark tasks as complete
-- Tasks remain after refresh using localStorage
+I also work on independent Python and MQL5 experiments focused on rule-based logic, testing and backtesting. These are learning projects, not claims of trading performance.
 
----
+## Experience and opportunities
 
-## 🛠 Tech Stack
-- HTML
-- CSS
-- JavaScript
-- Git
-- GitHub
+Completed a remote web development internship at Codveda Technologies and have previous hands-on IT support experience. I'm open to junior software development, graduate engineering, and technical support opportunities where I can contribute and grow.
 
----
-
-⭐ Always learning and building.
+[Connect on LinkedIn](https://na.linkedin.com/in/david-kambinda-83a56b388) · [Browse my repositories](https://github.com/davidsk-tech?tab=repositories)
