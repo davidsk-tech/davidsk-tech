@@ -10,7 +10,7 @@ I'm based in Windhoek, Namibia. I have completed the final year of my IT diploma
 
 | Project | What it demonstrates | Explore |
 | --- | --- | --- |
-| **FixTrack** | Team repair-tracking and inventory application; my contribution was modernizing the existing interface and layout | [Project case study](https://david-kambinda-portfolio.david-durkio-6420.chatgpt.site/fixtrack) |
+| **FixTrack** | Python Flask repair and inventory application (team project); my contribution was modernizing the interface and layout | [Live app](https://fixtrack-api-5091.onrender.com) · [Team repository](https://github.com/chahilapaulus1111-blip/FIXTRACK_PUBLIC_URL-) · [Case study](https://david-kambinda-portfolio.david-durkio-6420.chatgpt.site/fixtrack) |
 | **Codveda Web Development Internship** | Responsive multi-page portfolio, DOM interaction, JavaScript validation, and a task manager with persistent browser storage | [Source](https://github.com/davidsk-tech/codveda-web-internship) · [Live portfolio](https://davidsk-tech.github.io/codveda-web-internship/) · [To-Do app](https://davidsk-tech.github.io/codveda-web-internship/todo/) |
 | **NovaWatch** | Responsive product landing page, CSS layouts and animations, mobile navigation and a consistent visual design | [Source and setup](https://github.com/davidsk-tech/novawatch-landing-page) |
 | **DecodeLabs Python Projects** | Command-line application development: task management, expense tracking, a quiz game and a password generator exercise | [Source and usage](https://github.com/davidsk-tech/decodelabs_tasks) |
