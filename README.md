@@ -4,12 +4,13 @@
 
 I'm based in Windhoek, Namibia. I have completed the final year of my IT diploma and passed all modules; graduation is expected in 2027. I enjoy building practical applications, understanding how systems work, and troubleshooting problems from the user's point of view.
 
-[View my portfolio](https://davidsk-tech.github.io/codveda-web-internship/) · [LinkedIn](https://na.linkedin.com/in/david-kambinda-83a56b388)
+[View my portfolio](https://davidsk-tech.github.io/codveda-web-internship/) · [Backup portfolio](https://david-kambinda-portfolio.david-durkio-6420.chatgpt.site) · [LinkedIn](https://na.linkedin.com/in/david-kambinda-83a56b388)
 
 ## Featured projects
 
 | Project | What it demonstrates | Explore |
 | --- | --- | --- |
+| **FixTrack** | Team repair-tracking and inventory application; my contribution was modernizing the existing interface and layout | [Project case study](https://david-kambinda-portfolio.david-durkio-6420.chatgpt.site/fixtrack) |
 | **Codveda Web Development Internship** | Responsive multi-page portfolio, DOM interaction, JavaScript validation, and a task manager with persistent browser storage | [Source](https://github.com/davidsk-tech/codveda-web-internship) · [Live portfolio](https://davidsk-tech.github.io/codveda-web-internship/) · [To-Do app](https://davidsk-tech.github.io/codveda-web-internship/todo/) |
 | **NovaWatch** | Responsive product landing page, CSS layouts and animations, mobile navigation and a consistent visual design | [Source and setup](https://github.com/davidsk-tech/novawatch-landing-page) |
 | **DecodeLabs Python Projects** | Command-line application development: task management, expense tracking, a quiz game and a password generator exercise | [Source and usage](https://github.com/davidsk-tech/decodelabs_tasks) |
